@@ -12,7 +12,7 @@ Software engineer with hands-on experience in **Python, Java and Swift** across 
 | Project | What it is | Stack |
 |---|---|---|
 | [**Minhaj**](https://github.com/TasneemShy/Minhaj) | REST API for an online learning platform: 65 endpoints, ~260 tests at ~97% coverage, JWT with rotating refresh tokens, Arabic/English full-text search | Java 25 · Spring Boot 4 · PostgreSQL · Testcontainers · Docker · GitHub Actions |
-| [**Loomy**](https://github.com/TasneemShy/Loomy) | iOS app for private tutors: students, group sessions, partial payments and running balances, an earnings dashboard and a Face ID lock | Swift · SwiftUI · SwiftData · Swift Charts |
+| [**Loomy**](https://github.com/TasneemShy/Loomy) | iOS app for private tutors: students, group sessions, payments that can cover several lessons, an earnings dashboard, backup and PDF statements. 229 automated tests | Swift · SwiftUI · SwiftData · Swift Charts · GitHub Actions |
 
 ## How I work
 
